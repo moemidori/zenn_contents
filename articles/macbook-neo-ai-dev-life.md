@@ -60,7 +60,7 @@ Python の依存関係管理には、Rust 製のパッケージマネージャ�
 
 ---
 
-## 3. 第2章：AIエージェント（Hermes Agent & Orca）の活用
+## 3. AIエージェント（Hermes Agent & Orca）の活用
 
 リソースが限られた環境では、人が定型作業や作業状況の管理に費やす時間を減らすことが重要です。導入しているのは、ローカル環境を操作する AI エージェントフレームワーク [`Hermes Agent`](https://github.com/NousResearch/hermes-agent) と、マルチボットを統括するオーケストレーションランタイム **Orca** です。
 
@@ -103,7 +103,7 @@ flowchart LR
 
 ---
 
-## 4. 第3章：家計簿アプリ「Kakeibo」の構成
+## 4. 家計簿アプリ「Kakeibo」の設計と実装
 
 上記の環境で作成したのが、**[Next.js](https://nextjs.org/)** 15.5 + React 19（App Router）製のローカル向け家計簿アプリ **Kakeibo** です。
 
@@ -149,7 +149,7 @@ flowchart LR
 
 ---
 
-## まとめ
+## 5. まとめ
 
 今回は、MacBook Neo（メモリ 8 GB）で使っている開発環境と、家計簿アプリの構成を紹介しました。
 
