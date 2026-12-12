@@ -23,7 +23,7 @@ MacBook Neo（A18 Pro、メモリ 8 GB、SSD 256 GB）を開発用のメイン�
 
 ---
 
-## 2. 第1章：Dockerを使わないMacの開発環境
+## 2. Dockerを使わないMacの開発環境
 
 まずは開発の土台となるランタイム環境の構築です。コンテナを使わず、Apple Silicon の上で直接実行します。
 
