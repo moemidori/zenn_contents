@@ -105,7 +105,7 @@ flowchart LR
 
 ## 4. 家計簿アプリ「Kakeibo」の設計と実装
 
-上記の環境で作成したのが、**[Next.js](https://nextjs.org/)** 15.5 + React 19（App Router）製のローカル向け家計簿アプリ **Kakeibo** です。
+上記の環境で作成したのが、**[Next.js](https://nextjs.org/)** 15.5 + React 19（App Router）製のローカル向け家計簿アプリ **[Kakeibo](https://github.com/moemidori/kakeibo)** です。
 
 ### データの読み書きとFile System Access API
 データの読み書きには **[File System Access API](https://developer.mozilla.org/en-US/docs/Web/API/File_System_Access_API)** を使っています。
