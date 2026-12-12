@@ -3,7 +3,7 @@ title: "MacBook Neo（8 GB）で個人開発：ローカル環境とAIエージ�
 emoji: "⚡"
 type: "tech"
 topics: ["macos", "python", "nextjs", "ai", "個人開発"]
-published: false
+published: true
 ---
 
 MacBook Neo（A18 Pro、メモリ 8 GB、SSD 256 GB）を開発用のメインマシンとして使い、開発環境の構成と、家計簿アプリを作った際の工夫をまとめました。Docker を常時起動せず、必要なツールをローカルで動かしながら、Hermes Agent と Orca も開発に利用しています。
