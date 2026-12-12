@@ -3,7 +3,7 @@ title: "無料枠を活用したAIエージェント開発環境：9RouterとOrc
 emoji: "🚀"
 type: "tech"
 topics: ["macos", "ai", "9router", "orca", "aiagent"]
-published: false
+published: true
 ---
 
 ## 1. ローカルLLMを試して分かったこと
